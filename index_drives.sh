@@ -8,10 +8,10 @@
 INDEX_ROOT="/Volumes"
 
 # Excluded from indexing
-EXCLUDED_DRIVES=("Macintosh HD" "Time Machine" "com.apple.TimeMachine.localsnapshots")
+EXCLUDED_DRIVES=("Recovery" "Time Machine 4 TB" "com.apple.TimeMachine.localsnapshots" "Macintosh HD")
 
 # Directory for storing index files 
-OUTPUT_DIR="$HOME/External Drive indices"
+OUTPUT_DIR="$HOME/.external"
 
 ##########
 # Action #
